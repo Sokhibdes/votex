@@ -1,0 +1,6 @@
+dist/
+models/
+vendor/
+zaxira/
+dizayn/
+.DS_Store

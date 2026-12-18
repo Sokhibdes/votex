@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Votex</string>
+<key>CFBundleExecutable</key><string>Votex</string>
+<key>CFBundleIdentifier</key><string>io.github.sokhibdes.votex</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>3.1</string>
+<key>CFBundleVersion</key><string>5</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSUIElement</key><true/>
+<!-- Dvigatel ishlatib bo'lgan xotirani darhol tizimga qaytaradi: diktovkadan keyin 380 MB o'rniga 50 MB atrofida. -->
+<key>LSEnvironment</key><dict><key>MallocSpaceEfficient</key><string>1</string></dict>
+<key>NSMicrophoneUsageDescription</key><string>Gapirganingizni matnga aylantirish uchun. Ovoz Macdan tashqariga chiqmaydi.</string>
+</dict></plist>
